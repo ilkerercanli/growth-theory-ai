@@ -1,0 +1,45 @@
+model,olcut,yuzde,alt95,ust95
+XGBoost,precipitation +20%: growth falls,25.081999999999997,24.1592687564247,26.017432879698646
+XGBoost,"+1 °C, coldest quartile: growth falls",40.855999999999995,38.467456636721444,43.287174218092865
+XGBoost,"+1 °C, coldest quartile: growth rises",58.144,55.644757864557135,60.51436694662505
+XGBoost,"+1 °C, driest quartile: growth falls",68.95228961879644,67.33883954200479,70.56647346276081
+LMM,precipitation +20%: growth falls,0.0,0.0,0.0
+LMM,"+1 °C, coldest quartile: growth falls",100.0,100.0,100.0
+LMM,"+1 °C, coldest quartile: growth rises",0.0,0.0,0.0
+LMM,"+1 °C, driest quartile: growth falls",100.0,100.0,100.0
+U,precipitation +20%: growth falls,28.060000000000002,26.774042003058273,29.427514926283987
+U,"+1 °C, coldest quartile: growth falls",41.624,37.41803952958049,45.900793198342974
+U,"+1 °C, coldest quartile: growth rises",57.440000000000005,53.1833283263712,61.648629116752296
+U,"+1 °C, driest quartile: growth falls",64.58882761927596,61.00410225737478,68.04755073244253
+U+S,precipitation +20%: growth falls,10.716000000000001,9.62560117884465,11.813817047798835
+U+S,"+1 °C, coldest quartile: growth falls",26.184,22.96551881104291,29.591794280478677
+U+S,"+1 °C, coldest quartile: growth rises",72.44800000000001,68.92762635227044,75.80007451179964
+U+S,"+1 °C, driest quartile: growth falls",77.65523855190601,74.45171794626394,80.76923815375163
+"U+S (T, M, day length)",precipitation +20%: growth falls,12.026,11.019209092783148,13.122248734049698
+"U+S (T, M, day length)","+1 °C, coldest quartile: growth falls",15.52,12.895995458079721,18.297817590924716
+"U+S (T, M, day length)","+1 °C, coldest quartile: growth rises",83.408,80.54234953745636,86.08846504830734
+"U+S (T, M, day length)","+1 °C, driest quartile: growth falls",66.11524015024375,61.17930334541967,70.39944554037785
+"U+S (T, M, VPD, day length)",precipitation +20%: growth falls,10.636,9.601645483588818,11.721914778562759
+"U+S (T, M, VPD, day length)","+1 °C, coldest quartile: growth falls",23.784,19.345871401777725,29.106542248877123
+"U+S (T, M, VPD, day length)","+1 °C, coldest quartile: growth rises",74.392,69.1441311642403,78.83058080997331
+"U+S (T, M, VPD, day length)","+1 °C, driest quartile: growth falls",78.15072324782226,75.28330436139771,80.88226118050339
+T,precipitation +20%: growth falls,0.05,0.025823919943979957,0.0791070449312843
+T,"+1 °C, coldest quartile: growth falls",4.208,3.0028023114085602,5.511818474892341
+T,"+1 °C, coldest quartile: growth rises",95.072,93.6254303498119,96.39123458046431
+T,"+1 °C, driest quartile: growth falls",45.624550467513785,41.838403182163205,49.15278583636349
+T_D,precipitation +20%: growth falls,0.08800000000000001,0.05335673176785839,0.12587023649016155
+T_D,"+1 °C, coldest quartile: growth falls",3.9280000000000004,2.8851188644671852,5.123865304502118
+T_D,"+1 °C, coldest quartile: growth rises",95.49600000000001,94.20909975467616,96.64357334832913
+T_D,"+1 °C, driest quartile: growth falls",52.01790138256214,47.77347242144211,55.69824992847034
+T+S,precipitation +20%: growth falls,0.03,0.015823225251563204,0.047491015057574706
+T+S,"+1 °C, coldest quartile: growth falls",3.512,2.565610561481103,4.550321249808775
+T+S,"+1 °C, coldest quartile: growth rises",96.104,94.99282033593876,97.13418940007605
+T+S,"+1 °C, driest quartile: growth falls",58.051626308639015,53.75421950330382,62.0037155169584
+T_D+S,precipitation +20%: growth falls,0.044000000000000004,0.021889622010660612,0.07280611024522747
+T_D+S,"+1 °C, coldest quartile: growth falls",3.528,2.5829625221322394,4.596696208463068
+T_D+S,"+1 °C, coldest quartile: growth rises",96.056,94.91158126247916,97.08358114183338
+T_D+S,"+1 °C, driest quartile: growth falls",65.81155598177895,60.890276687909314,69.98752934079552
+T+S acclim.,precipitation +20%: growth falls,0.04,0.022757656655527418,0.060710011512876215
+T+S acclim.,"+1 °C, coldest quartile: growth falls",4.168,3.1538282652062732,5.383481749775289
+T+S acclim.,"+1 °C, coldest quartile: growth rises",95.288,93.98616498858274,96.41737781736123
+T+S acclim.,"+1 °C, driest quartile: growth falls",58.770878286581954,54.412329853310425,62.643759927874015

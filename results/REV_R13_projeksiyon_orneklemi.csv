@@ -1,0 +1,59 @@
+kume,olcut,deger
+all trees,n_trees,120332
+all trees,n_sites,6280
+all trees,region share: North America,0.562842801582289
+all trees,region share: Europe,0.27777316092145066
+all trees,region share: Asia,0.09147192766678855
+all trees,region share: Southern Hemisphere,0.0600671475584217
+all trees,region share: Diger,0.007844962271050094
+all trees,genus share: Pinus,0.2914519828474554
+all trees,genus share: Picea,0.1721902735764385
+all trees,genus share: Quercus,0.10481002559585148
+all trees,genus share: Pseudotsuga,0.0831615862779643
+all trees,genus share: Larix,0.06079014725924941
+all trees,genus share: Abies,0.04683708406741349
+all trees,genus share: Tsuga,0.048972841804341326
+all trees,genus share: Fagus,0.018822923245686934
+all trees,genus share: Juniperus,0.026759299272014096
+all trees,genus share: Nothofagus,0.014883821427384238
+all trees,latitude: median,44.150001525878906
+all trees,latitude: IQR,36.40–50.65
+all trees,elevation (km): median,0.9330000281333923
+all trees,elevation (km): IQR,0.26–1.88
+all trees,mean temperature 1901–1960 (°C): median,6.592222213745117
+all trees,mean temperature 1901–1960 (°C): IQR,1.82–10.35
+all trees,P/PET 1901–1960: median,0.9606509804725647
+all trees,P/PET 1901–1960: IQR,0.55–1.43
+all trees,"current radius (cm, cumulative ring width): median",16.735000610351562
+all trees,"current radius (cm, cumulative ring width): IQR",11.24–23.45
+all trees,last ring year: median,2001.0
+all trees,last ring year: IQR,1990.00–2010.00
+projection sample,n_trees,12000
+projection sample,n_sites,3772
+projection sample,region share: North America,0.5024166666666666
+projection sample,region share: Europe,0.3363333333333333
+projection sample,region share: Asia,0.10183333333333333
+projection sample,region share: Southern Hemisphere,0.049666666666666665
+projection sample,region share: Diger,0.00975
+projection sample,genus share: Pinus,0.30041666666666667
+projection sample,genus share: Picea,0.169
+projection sample,genus share: Quercus,0.09816666666666667
+projection sample,genus share: Pseudotsuga,0.08041666666666666
+projection sample,genus share: Larix,0.05383333333333333
+projection sample,genus share: Abies,0.04516666666666667
+projection sample,genus share: Tsuga,0.04058333333333333
+projection sample,genus share: Fagus,0.03216666666666667
+projection sample,genus share: Juniperus,0.025333333333333333
+projection sample,genus share: Nothofagus,0.008416666666666666
+projection sample,latitude: median,44.63330078125
+projection sample,latitude: IQR,37.11–50.40
+projection sample,elevation (km): median,0.949999988079071
+projection sample,elevation (km): IQR,0.29–1.85
+projection sample,mean temperature 1901–1960 (°C): median,6.5038886070251465
+projection sample,mean temperature 1901–1960 (°C): IQR,2.09–10.55
+projection sample,P/PET 1901–1960: median,0.9712139368057251
+projection sample,P/PET 1901–1960: IQR,0.56–1.43
+projection sample,"current radius (cm, cumulative ring width): median",17.082901000976562
+projection sample,"current radius (cm, cumulative ring width): IQR",11.71–23.72
+projection sample,last ring year: median,2007.0
+projection sample,last ring year: IQR,2002.00–2012.00

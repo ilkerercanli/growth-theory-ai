@@ -1,0 +1,43 @@
+kok_mm,olcut,deger
+500,kurak alanlarda ortalama toprak nemi (v/v),0.24606461822986603
+500,"kurak alanlarda alt sınırdaki (≤0,011) ay oranı",0.0007704951715635915
+500,kurak alanlarda aylar arası standart sapma,0.09293010830879211
+1000,kurak alanlarda ortalama toprak nemi (v/v),0.17512904107570648
+1000,"kurak alanlarda alt sınırdaki (≤0,011) ay oranı",0.0002760941031436203
+1000,kurak alanlarda aylar arası standart sapma,0.05142030864953995
+2000,kurak alanlarda ortalama toprak nemi (v/v),0.11145257204771042
+2000,"kurak alanlarda alt sınırdaki (≤0,011) ay oranı",0.000330670844462708
+2000,kurak alanlarda aylar arası standart sapma,0.027811622247099876
+500,kurak test RMSE,1.0738105773925781
+500,kurak test bias,0.4807347059249878
+500,kurak test NLL,1.5494468607273273
+500,kurak test CRPS,0.5930158852217461
+500,kurak test kapsama90,0.8228782999905078
+500,RMSE farkı (bu − 1000 mm),-0.09001985071709462
+500,RMSE farkı %95 alt,-0.10893966409710044
+500,RMSE farkı %95 üst,-0.0717291161130108
+500,egitim: nemle sınırlı ay oranı,0.3758208453655243
+500,"egitim: yanlılık (tahmin − gözlenen, log)",-0.04328981414437294
+500,kurak_test: nemle sınırlı ay oranı,0.8094433546066284
+500,"kurak_test: yanlılık (tahmin − gözlenen, log)",-0.5520561337471008
+1000,kurak test RMSE,1.1638305187225342
+1000,kurak test bias,0.5802594423294067
+1000,kurak test NLL,1.6555669440687186
+1000,kurak test CRPS,0.6456431310446625
+1000,kurak test kapsama90,0.7936609514987842
+1000,egitim: nemle sınırlı ay oranı,0.3432700037956238
+1000,"egitim: yanlılık (tahmin − gözlenen, log)",-0.02611098252236843
+1000,kurak_test: nemle sınırlı ay oranı,0.8023625016212463
+1000,"kurak_test: yanlılık (tahmin − gözlenen, log)",-0.5213199257850647
+2000,kurak test RMSE,1.2753292322158813
+2000,kurak test bias,0.697627604007721
+2000,kurak test NLL,1.7220239148799663
+2000,kurak test CRPS,0.7033778262000135
+2000,kurak test kapsama90,0.7738539674989595
+2000,RMSE farkı (bu − 1000 mm),0.11149867630223675
+2000,RMSE farkı %95 alt,0.07923441104539261
+2000,RMSE farkı %95 üst,0.1432481243187244
+2000,egitim: nemle sınırlı ay oranı,0.3985016644001007
+2000,"egitim: yanlılık (tahmin − gözlenen, log)",0.010089334100484848
+2000,kurak_test: nemle sınırlı ay oranı,0.812767505645752
+2000,"kurak_test: yanlılık (tahmin − gözlenen, log)",-0.7070303559303284

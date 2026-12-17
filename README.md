@@ -1,8 +1,8 @@
-# Climate-sensitive tree radial growth models constrained by growth theory: historical accuracy and projected responses to climate change across the International Tree-Ring Data Bank
+# Theory-guided AI reveals divergent tree growth projections under climate change despite similar historical accuracy
 
 Code, trained-model outputs and site-level results for:
 
-> Ercanlı, İ. *Climate-sensitive tree radial growth models constrained by growth theory: historical accuracy and projected responses to climate change across the International Tree-Ring Data Bank.* Manuscript under review.
+> Ercanlı, İ. *Theory-guided AI reveals divergent tree growth projections under climate change despite similar historical accuracy.* Manuscript under review.
 
 **Interactive map of the projections:** https://ilkerercanli.github.io/growth-theory-ai/
 
@@ -54,6 +54,7 @@ Comments and variable names in the scripts and notebooks are partly in Turkish; 
 | 12 | `notebooks/08_final_models_and_CMIP6_projections.ipynb` | Final models on all data (5 seeds) and CMIP6 projections at fixed size and free-running |
 | 13 | `notebooks/09_independent_benchmark_and_uncertainty.ipynb` | Spatial-block benchmark of climate sensitivity, aggregated R², projection uncertainty, *B*max check |
 | 14 | `notebooks/10_final_checks_vpd_powerlaw_warming.ipynb` | VPD-limited model (T_D+S), power-law potential, causes of divergence, residuals under recent warming |
+| 15 | `notebooks/11_revision_analyses.ipynb` | Analyses added in revision: identical-input unconstrained networks, site random effects, models without interannual climate, perturbation magnitudes, response curves, input decomposition of projections, 20 mm screen, rooting depth and elevation sensitivity (results/REV_*.csv) |
 
 ## Data and licences
 

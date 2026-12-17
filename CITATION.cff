@@ -1,12 +1,12 @@
 cff-version: 1.2.0
 message: "If you use this code or these results, please cite them as below."
-title: "Climate-sensitive tree radial growth models constrained by growth theory: historical accuracy and projected responses to climate change across the International Tree-Ring Data Bank: code and results"
+title: "Theory-guided AI reveals divergent tree growth projections under climate change despite similar historical accuracy: code and results"
 authors:
   - family-names: "Ercanlı"
     given-names: "İlker"
     affiliation: "Department of Forest Engineering, Faculty of Forestry, Çankırı Karatekin University, Türkiye"
-version: "1.0.0"
-date-released: "2026-11-03"
+version: "1.1.0"
+date-released: "2026-12-14"
 license: MIT
 repository-code: "https://github.com/ilkerercanli/growth-theory-ai"
 url: "https://ilkerercanli.github.io/growth-theory-ai/"
